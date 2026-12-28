@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172a40;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+.display { font-family: 'Manrope', sans-serif; }
+.nav-item { transition: color .18s ease, background .18s ease; }
+.card { border: 1px solid #e8eef5; background: white; border-radius: 16px; box-shadow: 0 10px 35px rgba(27, 50, 77, .045); }
+.field { width: 100%; border: 1px solid #dfe7ef; border-radius: 10px; padding: 11px 13px; color: #172a40; background: #fff; outline: none; transition: border-color .15s, box-shadow .15s; }
+.field:focus { border-color: #159b91; box-shadow: 0 0 0 3px rgba(21, 155, 145, .11); }
+.field::placeholder { color: #9aa8b8; }
+.label { display: block; font-size: 12px; font-weight: 700; color: #41546b; margin-bottom: 7px; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+@media (max-width: 768px) {
+  .mobile-nav { overflow-x: auto; }
+}
